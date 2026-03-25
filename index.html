@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Javeria Zia | Software Engineer & Web Developer</title>
+    <meta name="description"
+        content="Portfolio of Javeria Zia - Software Engineering student, web developer, and UI/UX designer." />
+    <link rel="stylesheet" href="style.css" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400&display=swap"
+        rel="stylesheet" />
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+    <!-- ==================== NAVBAR ==================== -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo text-gradient">JZ</a>
+            <div class="nav-links" id="navLinks">
+                <a href="#home" onclick="smoothScroll(event,'home')">Home</a>
+                <a href="#about" onclick="smoothScroll(event,'about')">About</a>
+                <a href="#services" onclick="smoothScroll(event,'services')">Services</a>
+                <a href="#skills" onclick="smoothScroll(event,'skills')">Skills</a>
+                <a href="#projects" onclick="smoothScroll(event,'projects')">Projects</a>
+                <a href="#experience" onclick="smoothScroll(event,'experience')">Experience</a>
+                <a href="#contact" onclick="smoothScroll(event,'contact')">Contact</a>
+            </div>
+            <div class="nav-actions">
+                <button class="icon-btn" id="themeToggle" onclick="toggleTheme()" aria-label="Toggle theme">
+                    <i data-lucide="moon" id="themeIconMoon"></i>
+                    <i data-lucide="sun" id="themeIconSun" style="display:none"></i>
+                </button>
+                <button class="icon-btn hamburger" id="hamburger" onclick="toggleMenu()" aria-label="Menu">
+                    <i data-lucide="menu" id="menuIcon"></i>
+                    <i data-lucide="x" id="closeIcon" style="display:none"></i>
+                </button>
+            </div>
+        </div>
+        <div class="mobile-menu" id="mobileMenu">
+            <a href="#home" onclick="smoothScroll(event,'home')">Home</a>
+            <a href="#about" onclick="smoothScroll(event,'about')">About</a>
+            <a href="#services" onclick="smoothScroll(event,'services')">Services</a>
+            <a href="#skills" onclick="smoothScroll(event,'skills')">Skills</a>
+            <a href="#projects" onclick="smoothScroll(event,'projects')">Projects</a>
+            <a href="#experience" onclick="smoothScroll(event,'experience')">Experience</a>
+            <a href="#contact" onclick="smoothScroll(event,'contact')">Contact</a>
+        </div>
+    </nav>
+    <!-- ==================== HERO ==================== -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="hero-text fade-up">
+                <p class="hero-subtitle">Software Engineer · Web Developer</p>
+                <h1>Hi, I'm <span class="text-gradient">Javeria Zia</span></h1>
+                <p class="hero-desc">A passionate Software Engineering student aspiring to become a skilled web
+                    developer with expertise in UI/UX design, creating impactful digital experiences.</p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn btn-primary" onclick="smoothScroll(event,'contact')">Get in Touch</a>
+                    <a href="#projects" class="btn btn-outline" onclick="smoothScroll(event,'projects')">View
+                        Projects</a>
+                </div>
+                <div class="social-links">
+                    <a href="https://linkedin.com" target="_blank" class="social-icon"><i
+                            data-lucide="linkedin"></i></a>
+                    <a href="https://github.com" target="_blank" class="social-icon"><i data-lucide="github"></i></a>
+                    <a href="mailto:javeria@example.com" class="social-icon"><i data-lucide="mail"></i></a>
+                </div>
+            </div>
+            <div class="hero-graphic fade-up">
+                <div class="hero-circle outer">
+                    <div class="hero-circle inner">
+                        <span class="text-gradient hero-initials">JZ</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-arrow bounce">
+            <i data-lucide="arrow-down"></i>
+        </div>
+    </section>
+    <!-- ==================== ABOUT ==================== -->
+    <section id="about" class="section bg-alt">
+        <div class="container">
+            <p class="section-label">About Me</p>
+            <h2 class="section-title">Know Me <span class="text-gradient">Better</span></h2>
+            <div class="about-grid">
+                <div class="about-text fade-up">
+                    <p>I am <strong>Javeria Zia</strong>, a 6th semester Software Engineering student at
+                        <strong>LCWU</strong> (Lahore College for Women University). I completed my college education
+                        from <strong>PGC</strong> and have been on a relentless journey of growth ever since.</p>
+                    <p>My passion lies in building beautiful, functional web experiences. I combine my technical skills
+                        in development with a keen eye for UI/UX design, digital marketing, and generative AI to create
+                        solutions that truly make a difference.</p>
+                </div>
+                <div class="about-cards fade-up">
+                    <div class="about-card">
+                        <div class="about-card-icon"><i data-lucide="graduation-cap"></i></div>
+                        <div>
+                            <h3>Education</h3>
+                            <p>BS Software Engineering (6th Semester) – LCWU | College – PGC</p>
+                        </div>
+                    </div>
+                    <div class="about-card">
+                        <div class="about-card-icon"><i data-lucide="award"></i></div>
+                        <div>
+                            <h3>Certifications</h3>
+                            <p>Google Certified in Python & Operating Systems | CodeBees Coding Competition | Gen AI
+                                Hackathon</p>
+                        </div>
+                    </div>
+                    <div class="about-card">
+                        <div class="about-card-icon"><i data-lucide="briefcase"></i></div>
+                        <div>
+                            <h3>Internship</h3>
+                            <p>Web Development Internship at Udevs | TedX Participant</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ==================== SERVICES ==================== -->
+    <section id="services" class="section">
+        <div class="container">
+            <p class="section-label">Services</p>
+            <h2 class="section-title">What I <span class="text-gradient">Offer</span></h2>
+            <div class="services-grid">
+                <div class="service-card fade-up">
+                    <div class="service-icon"><i data-lucide="code"></i></div>
+                    <h3>Web Development</h3>
+                    <p>Building responsive, modern websites using HTML, CSS, JavaScript and React.</p>
+                </div>
+                <div class="service-card fade-up">
+                    <div class="service-icon"><i data-lucide="palette"></i></div>
+                    <h3>UI/UX Design</h3>
+                    <p>Creating intuitive, beautiful interfaces with focus on user experience.</p>
+                </div>
+                <div class="service-card fade-up">
+                    <div class="service-icon"><i data-lucide="globe"></i></div>
+                    <h3>Full-Stack Solutions</h3>
+                    <p>End-to-end web applications with frontend and backend integration.</p>
+                </div>
+                <div class="service-card fade-up">
+                    <div class="service-icon"><i data-lucide="cpu"></i></div>
+                    <h3>AI & Chatbots</h3>
+                    <p>Developing AI-powered chatbots and intelligent applications.</p>
+                </div>
+                <div class="service-card fade-up">
+                    <div class="service-icon"><i data-lucide="bar-chart-3"></i></div>
+                    <h3>Digital Marketing</h3>
+                    <p>Strategic digital marketing to boost online presence and engagement.</p>
+                </div>
+                <div class="service-card fade-up">
+                    <div class="service-icon"><i data-lucide="sparkles"></i></div>
+                    <h3>Generative AI</h3>
+                    <p>Leveraging generative AI tools for innovative content and solutions.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ==================== SKILLS ==================== -->
+    <section id="skills" class="section bg-alt">
+        <div class="container">
+            <p class="section-label">Skills</p>
+            <h2 class="section-title">My <span class="text-gradient">Expertise</span></h2>
+            <div class="skills-grid">
+                <div class="skill-item fade-up" data-level="90">
+                    <div class="skill-header"><span>HTML/CSS</span><span class="skill-pct">90%</span></div>
+                    <div class="skill-bar">
+                        <div class="skill-fill" style="--level:90%"></div>
+                    </div>
+                </div>
+                <div class="skill-item fade-up" data-level="85">
+                    <div class="skill-header"><span>JavaScript</span><span class="skill-pct">85%</span></div>
+                    <div class="skill-bar">
+                        <div class="skill-fill" style="--level:85%"></div>
+                    </div>
+                </div>
+                <div class="skill-item fade-up" data-level="75">
+                    <div class="skill-header"><span>React</span><span class="skill-pct">75%</span></div>
+                    <div class="skill-bar">
+                        <div class="skill-fill" style="--level:75%"></div>
+                    </div>
+                </div>
+                <div class="skill-item fade-up" data-level="80">
+                    <div class="skill-header"><span>Python</span><span class="skill-pct">80%</span></div>
+                    <div class="skill-bar">
+                        <div class="skill-fill" style="--level:80%"></div>
+                    </div>
+                </div>
+                <div class="skill-item fade-up" data-level="78">
+                    <div class="skill-header"><span>C++</span><span class="skill-pct">78%</span></div>
+                    <div class="skill-bar">
+                        <div class="skill-fill" style="--level:78%"></div>
+                    </div>
+                </div>
+                <div class="skill-item fade-up" data-level="82">
+                    <div class="skill-header"><span>UI/UX Design</span><span class="skill-pct">82%</span></div>
+                    <div class="skill-bar">
+                        <div class="skill-fill" style="--level:82%"></div>
+                    </div>
+                </div>
+                <div class="skill-item fade-up" data-level="70">
+                    <div class="skill-header"><span>Digital Marketing</span><span class="skill-pct">70%</span></div>
+                    <div class="skill-bar">
+                        <div class="skill-fill" style="--level:70%"></div>
+                    </div>
+                </div>
+                <div class="skill-item fade-up" data-level="75">
+                    <div class="skill-header"><span>Generative AI</span><span class="skill-pct">75%</span></div>
+                    <div class="skill-bar">
+                        <div class="skill-fill" style="--level:75%"></div>
+                    </div>
+                </div>
+                <div class="skill-item fade-up" data-level="80">
+                    <div class="skill-header"><span>OOP & DSA</span><span class="skill-pct">80%</span></div>
+                    <div class="skill-bar">
+                        <div class="skill-fill" style="--level:80%"></div>
+                    </div>
+                </div>
+                <div class="skill-item fade-up" data-level="72">
+                    <div class="skill-header"><span>Git & GitHub</span><span class="skill-pct">72%</span></div>
+                    <div class="skill-bar">
+                        <div class="skill-fill" style="--level:72%"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ==================== PROJECTS ==================== -->
+    <section id="projects" class="section">
+        <div class="container">
+            <p class="section-label">Portfolio</p>
+            <h2 class="section-title">Featured <span class="text-gradient">Projects</span></h2>
+            <div class="projects-grid">
+                <div class="project-card fade-up">
+                    <div class="project-img">
+                        <div class="project-placeholder">🎮</div>
+                        <div class="project-overlay"><i data-lucide="external-link"></i></div>
+                    </div>
+                    <div class="project-info">
+                        <span class="project-role">Sole Developer</span>
+                        <h3>Sudoku Game</h3>
+                        <p>Interactive Sudoku puzzle game integrated with OOP and data structures for efficient gameplay
+                            logic.</p>
+                        <div class="tech-tags"><span>C++</span><span>OOP</span><span>DSA</span></div>
+                    </div>
+                </div>
+                <div class="project-card fade-up">
+                    <div class="project-img">
+                        <div class="project-placeholder">🤖</div>
+                        <div class="project-overlay"><i data-lucide="external-link"></i></div>
+                    </div>
+                    <div class="project-info">
+                        <span class="project-role">Developer</span>
+                        <h3>AI Chatbot App</h3>
+                        <p>Intelligent chatbot application powered by AI, capable of natural conversations and task
+                            assistance.</p>
+                        <div class="tech-tags"><span>Python</span><span>AI/ML</span><span>NLP</span></div>
+                    </div>
+                </div>
+                <div class="project-card fade-up">
+                    <div class="project-img">
+                        <div class="project-placeholder">🚗</div>
+                        <div class="project-overlay"><i data-lucide="external-link"></i></div>
+                    </div>
+                    <div class="project-info">
+                        <span class="project-role">Full-Stack Developer</span>
+                        <h3>Car Showroom System</h3>
+                        <p>Comprehensive car showroom website with inventory management, booking, and gallery features.
+                        </p>
+                        <div class="tech-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>React</span></div>
+                    </div>
+                </div>
+                <div class="project-card fade-up">
+                    <div class="project-img">
+                        <div class="project-placeholder">🏥</div>
+                        <div class="project-overlay"><i data-lucide="external-link"></i></div>
+                    </div>
+                    <div class="project-info">
+                        <span class="project-role">Full-Stack Developer</span>
+                        <h3>Hospital Management System</h3>
+                        <p>Complete hospital management platform with patient records, scheduling, and dashboard
+                            analytics.</p>
+                        <div class="tech-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Bootstrap</span></div>
+                    </div>
+                </div>
+                <div class="project-card fade-up">
+                    <div class="project-img">
+                        <div class="project-placeholder">🎓</div>
+                        <div class="project-overlay"><i data-lucide="external-link"></i></div>
+                    </div>
+                    <div class="project-info">
+                        <span class="project-role">Full-Stack Developer</span>
+                        <h3>University Management System</h3>
+                        <p>University portal for enrollment, course management, student records and administrative
+                            tasks.</p>
+                        <div class="tech-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>React</span></div>
+                    </div>
+                </div>
+                <div class="project-card fade-up">
+                    <div class="project-img">
+                        <div class="project-placeholder">💪</div>
+                        <div class="project-overlay"><i data-lucide="external-link"></i></div>
+                    </div>
+                    <div class="project-info">
+                        <span class="project-role">Designer & Developer</span>
+                        <h3>JZ Fitness Hub</h3>
+                        <p>Personal fitness website featuring workout plans, nutrition guides, and progress tracking
+                            tools.</p>
+                        <div class="tech-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ==================== EXPERIENCE ==================== -->
+    <section id="experience" class="section bg-alt">
+        <div class="container">
+            <p class="section-label">Experience & Achievements</p>
+            <h2 class="section-title">My <span class="text-gradient">Journey</span></h2>
+            <div class="experience-grid">
+                <div class="timeline">
+                    <h3 class="exp-heading">Experience</h3>
+                    <div class="timeline-item fade-up">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-meta"><i data-lucide="calendar" style="width:14px;height:14px"></i> 2024 –
+                            Present &nbsp; <i data-lucide="map-pin" style="width:14px;height:14px"></i> Udevs</div>
+                        <h4>Web Development Intern</h4>
+                        <p>Building responsive web applications, collaborating with design teams, implementing UI
+                            components, and contributing to frontend architecture.</p>
+                    </div>
+                    <div class="timeline-item fade-up">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-meta"><i data-lucide="calendar" style="width:14px;height:14px"></i> 2024
+                            &nbsp; <i data-lucide="map-pin" style="width:14px;height:14px"></i> TedX</div>
+                        <h4>TedX Participant</h4>
+                        <p>Participated in TedX events, gaining insights into innovation, technology, and leadership
+                            from world-class speakers.</p>
+                    </div>
+                    <div class="timeline-item fade-up">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-meta"><i data-lucide="calendar" style="width:14px;height:14px"></i> 2024
+                            &nbsp; <i data-lucide="map-pin" style="width:14px;height:14px"></i> Hackathon</div>
+                        <h4>Gen AI Hackathon</h4>
+                        <p>Participated in a Generative AI hackathon, building innovative AI-powered solutions under
+                            time constraints.</p>
+                    </div>
+                    <div class="timeline-item fade-up">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-meta"><i data-lucide="calendar" style="width:14px;height:14px"></i> 2023
+                            &nbsp; <i data-lucide="map-pin" style="width:14px;height:14px"></i> CodeBees</div>
+                        <h4>CodeBees Coding Competition</h4>
+                        <p>Competed in a coding competition, solving algorithmic challenges and demonstrating strong
+                            problem-solving skills.</p>
+                    </div>
+                </div>
+                <div class="achievements">
+                    <h3 class="exp-heading">Achievements & Awards</h3>
+                    <div class="achievement-item fade-up">
+                        <div class="achievement-num">1</div><span>Google Certified in Python</span>
+                    </div>
+                    <div class="achievement-item fade-up">
+                        <div class="achievement-num">2</div><span>Google Certified in Operating Systems</span>
+                    </div>
+                    <div class="achievement-item fade-up">
+                        <div class="achievement-num">3</div><span>CodeBees Coding Competition Certificate</span>
+                    </div>
+                    <div class="achievement-item fade-up">
+                        <div class="achievement-num">4</div><span>Gen AI Hackathon Participant</span>
+                    </div>
+                    <div class="achievement-item fade-up">
+                        <div class="achievement-num">5</div><span>TedX Participant</span>
+                    </div>
+                    <div class="achievement-item fade-up">
+                        <div class="achievement-num">6</div><span>Udevs Internship Certificate</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ==================== TESTIMONIALS ==================== -->
+    <section id="testimonials" class="section">
+        <div class="container">
+            <p class="section-label">Testimonials</p>
+            <h2 class="section-title">What People <span class="text-gradient">Say</span></h2>
+            <div class="testimonials-grid">
+                <div class="testimonial-card fade-up">
+                    <i data-lucide="quote" class="quote-icon"></i>
+                    <p class="testimonial-text">"Javeria demonstrated exceptional skills during her internship. Her
+                        ability to quickly learn and implement complex web features was impressive."</p>
+                    <div class="testimonial-author"><strong>Ahmed Khan</strong><span>Team Lead at Udevs</span></div>
+                </div>
+                <div class="testimonial-card fade-up">
+                    <i data-lucide="quote" class="quote-icon"></i>
+                    <p class="testimonial-text">"One of the most dedicated students I've taught. Her projects always go
+                        above and beyond expectations with clean code and creative designs."</p>
+                    <div class="testimonial-author"><strong>Dr. Sarah Ali</strong><span>Professor at LCWU</span></div>
+                </div>
+                <div class="testimonial-card fade-up">
+                    <i data-lucide="quote" class="quote-icon"></i>
+                    <p class="testimonial-text">"Working with Javeria during the Gen AI Hackathon was a great
+                        experience. She brought creative solutions and strong technical skills to the team."</p>
+                    <div class="testimonial-author"><strong>Fatima Noor</strong><span>Hackathon Teammate</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ==================== CONTACT ==================== -->
+    <section id="contact" class="section bg-alt">
+        <div class="container">
+            <p class="section-label">Contact</p>
+            <h2 class="section-title">Get In <span class="text-gradient">Touch</span></h2>
+            <div class="contact-grid">
+                <div class="contact-info fade-up">
+                    <p class="contact-desc">I'm always open to new opportunities, collaborations, and exciting projects.
+                        Feel free to reach out!</p>
+                    <div class="contact-item">
+                        <div class="contact-icon"><i data-lucide="mail"></i></div>
+                        <div><span>Email</span><strong>javeriazia678@gmail.com</strong></div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon"><i data-lucide="phone"></i></div>
+                        <div><span>Phone</span><strong>+92 321 4454036</strong></div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon"><i data-lucide="map-pin"></i></div>
+                        <div><span>Location</span><strong>Lahore, Pakistan</strong></div>
+                    </div>
+                    <div class="social-links" style="margin-top:1.5rem">
+                        <a href="https://www.linkedin.com/in/javeria-zia-2ba340383?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" class="social-icon"><i
+                                data-lucide="linkedin"></i></a>
+                        <a href="https://github.com/Javer33" target="_blank" class="social-icon"><i
+                                data-lucide="github"></i></a>
+                    </div>
+                </div>
+                <form id="contactForm" class="contact-form fade-up">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" placeholder="Your Name" required maxlength="100" />
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" placeholder="your@email.com" required
+                            maxlength="255" />
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" placeholder="Your message..." required maxlength="1000"
+                            rows="5"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary" id="submitBtn">
+                        <i data-lucide="send" style="width:18px;height:18px"></i> Send Message
+                    </button>
+                    <p id="formStatus" class="form-status"></p>
+                </form>
+            </div>
+        </div>
+    </section>
+    <!-- ==================== FOOTER ==================== -->
+    <footer>
+        <div class="container footer-content">
+            <p>© 2026 Javeria Zia. All rights reserved.</p>
+            <p>Made with <i data-lucide="heart"
+                    style="width:14px;height:14px;color:var(--primary);vertical-align:middle"></i> by Javeria Zia</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>
